@@ -1,0 +1,72 @@
+name: Convert WordPress XML to Markdown
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Convert XML to Jekyll Markdown
+        run: |
+          python3 - << 'EOF'
+          import os, re, xml.etree.ElementTree as ET
+
+          xml_file = "servantoftheskies-pengabdilangit.WordPress.2026-11-30.xml"
+          os.makedirs("_posts", exist_ok=True)
+
+          ns = {
+              "wp": "http://wordpress.org/export/1.2/",
+              "content": "http://purl.org/rss/1.0/modules/content/",
+          }
+
+          tree = ET.parse(xml_file)
+          root = tree.getroot()
+          channel = root.find("channel")
+          count = 0
+
+          for item in channel.findall("item"):
+              post_type = item.findtext("wp:post_type", "", ns)
+              status = item.findtext("wp:status", "", ns)
+              if post_type != "post" or status != "publish":
+                  continue
+
+              title = (item.findtext("title") or "Untitled").strip()
+              safe_title = title.replace('"', '\\"')
+              content = item.findtext("content:encoded", "", ns) or ""
+              date_str = item.findtext("wp:post_date", "", ns) or "2020-01-01 00:00:00"
+              date_part = date_str.split(" ")[0]
+              if not re.match(r"^\d{4}-\d{2}-\d{2}$", date_part):
+                  date_part = "2020-01-01"
+
+              slug = item.findtext("wp:post_name", "", ns) or re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+              slug = re.sub(r"[^a-zA-Z0-9\-_]+", "-", slug).strip("-") or f"post-{count}"
+
+              filename = f"_posts/{date_part}-{slug}.md"
+              frontmatter = f'---\nlayout: post\ntitle: "{safe_title}"\ndate: {date_str}\n---\n\n'
+
+              with open(filename, "w", encoding="utf-8") as f:
+                  f.write(frontmatter + content.strip() + "\n")
+              count += 1
+
+          print(f"Converted {count} published posts into _posts/.")
+          EOF
+
+      - name: Commit converted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add _posts
+          git commit -m "Convert WordPress XML export to Jekyll posts" || echo "No changes to commit"
+          git push
