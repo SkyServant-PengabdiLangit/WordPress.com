@@ -1,0 +1,44 @@
+name: Convert WordPress XML to Markdown
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Convert XML to Markdown
+        run: |
+          npx --yes wordpress-export-to-markdown \
+            --input="servantoftheskies-pengabdilangit.WordPress.2026-11-30.xml" \
+            --output="output" \
+            --year-folders=false \
+            --month-folders=false \
+            --post-folders=false \
+            --prefix-date=true \
+            --save-attached-images=true
+
+      - name: Move posts into _posts/
+        run: |
+          mkdir -p _posts
+          if [ -d "output/posts" ]; then cp -r output/posts/* _posts/; fi
+          if [ -d "output/images" ]; then cp -r output/images ./; fi
+
+      - name: Commit converted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add _posts images || true
+          git commit -m "Convert WordPress XML export to Markdown posts" || echo "No changes to commit"
+          git push
