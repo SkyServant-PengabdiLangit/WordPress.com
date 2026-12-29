@@ -3,3 +3,4 @@ theme: minima
 permalink: /:year/:month/:day/:title/
 baseurl: "/WordPress.com"
 url: "https://skyservant-pengabdilangit.github.io"
+description: "WordPress.com"
