@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Reverse-Engineering and Digitizing the Lost Topology of the RAF VC-10 Series 1106 (3D Printing Pack Edition)"
 date: 2026-07-23 12:01:32
+wp_status: publish
 ---
 
 <!-- wp:heading -->

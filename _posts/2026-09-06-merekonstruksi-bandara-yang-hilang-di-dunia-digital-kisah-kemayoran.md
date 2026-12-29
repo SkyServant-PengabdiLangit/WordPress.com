@@ -2,6 +2,7 @@
 layout: post
 title: "Merekonstruksi Bandara yang Hilang di Dunia Digital: Kisah Kemayoran"
 date: 2026-09-06 13:38:08
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

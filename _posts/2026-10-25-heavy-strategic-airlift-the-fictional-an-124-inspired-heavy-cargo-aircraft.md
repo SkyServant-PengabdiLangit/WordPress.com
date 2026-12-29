@@ -2,6 +2,7 @@
 layout: post
 title: "Heavy Strategic Airlift: The Fictional An-124-Inspired Heavy Cargo Aircraft"
 date: 2026-10-25 18:07:48
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

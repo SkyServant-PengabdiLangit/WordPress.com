@@ -2,6 +2,7 @@
 layout: post
 title: "Retro-Futuristic VIP Transport: The Fictional VC10/Il-62-Inspired Rear-Quad Private Jetliner"
 date: 2026-11-18 17:09:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Pioneer Jet Age: The Fictional DC-8-10-Inspired Vintage Quad-Jetliner"
 date: 2026-10-13 16:06:49
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

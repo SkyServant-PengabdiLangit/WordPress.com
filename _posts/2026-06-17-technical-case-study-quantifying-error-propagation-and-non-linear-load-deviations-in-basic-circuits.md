@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Quantifying Error Propagation and Non-Linear Load Deviations in Basic Circuits"
 date: 2026-06-17 14:21:24
+wp_status: publish
 ---
 
 <!-- wp:heading {"style":{"typography":{"textAlign":"center"}}} -->

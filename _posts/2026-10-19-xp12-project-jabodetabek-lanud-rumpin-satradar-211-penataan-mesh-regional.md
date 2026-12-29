@@ -2,6 +2,7 @@
 layout: post
 title: "[XP12] Project Jabodetabek: Lanud Rumpin / Satradar 211 &amp; Penataan Mesh Regional"
 date: 2026-10-19 11:59:20
+wp_status: publish
 ---
 
 <!-- wp:heading {"level":3} -->

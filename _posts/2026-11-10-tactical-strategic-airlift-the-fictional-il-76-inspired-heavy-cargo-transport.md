@@ -2,6 +2,7 @@
 layout: post
 title: "Tactical Strategic Airlift: The Fictional Il-76-Inspired Heavy Cargo Transport"
 date: 2026-11-10 16:52:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

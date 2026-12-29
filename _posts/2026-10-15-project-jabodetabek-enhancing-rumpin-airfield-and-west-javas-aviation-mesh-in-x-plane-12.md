@@ -2,6 +2,7 @@
 layout: post
 title: "Project Jabodetabek: Enhancing Rumpin Airfield and West Java’s Aviation Mesh in X-Plane 12"
 date: 2026-10-15 12:55:12
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "The Mechatronics Oversight: How the 737 MAX Upgraded an Engine and Broke a Flight Model"
 date: 2026-06-21 12:42:46
+wp_status: publish
 ---
 
 <!-- wp:heading {"level":6} -->

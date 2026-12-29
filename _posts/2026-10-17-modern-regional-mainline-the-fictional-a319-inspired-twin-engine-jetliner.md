@@ -2,6 +2,7 @@
 layout: post
 title: "Modern Regional Mainline: The Fictional A319-Inspired Twin-Engine Jetliner"
 date: 2026-10-17 14:24:10
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

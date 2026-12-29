@@ -2,6 +2,7 @@
 layout: post
 title: "Cold War Watchpoints: Mastering Mountain and Cliffside Rotary Operations in Primorsky Krai"
 date: 2026-10-08 10:39:04
+wp_status: publish
 ---
 
 <!-- wp:heading {"level":3} -->

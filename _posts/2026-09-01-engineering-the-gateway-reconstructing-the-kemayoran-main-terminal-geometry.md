@@ -2,6 +2,7 @@
 layout: post
 title: "Engineering the Gateway: Reconstructing the Kemayoran Main Terminal Geometry"
 date: 2026-09-01 14:20:43
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

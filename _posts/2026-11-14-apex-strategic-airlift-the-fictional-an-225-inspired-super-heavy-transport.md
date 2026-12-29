@@ -2,6 +2,7 @@
 layout: post
 title: "Apex Strategic Airlift: The Fictional An-225-Inspired Super-Heavy Transport"
 date: 2026-11-14 16:22:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

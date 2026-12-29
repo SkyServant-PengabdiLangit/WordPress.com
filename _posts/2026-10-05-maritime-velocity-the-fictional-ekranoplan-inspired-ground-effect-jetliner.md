@@ -2,6 +2,7 @@
 layout: post
 title: "Maritime Velocity: The Fictional Ekranoplan-Inspired Ground-Effect Jetliner"
 date: 2026-10-05 16:27:58
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

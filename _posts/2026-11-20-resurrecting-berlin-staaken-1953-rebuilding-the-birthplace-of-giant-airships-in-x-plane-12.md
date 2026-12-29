@@ -2,6 +2,7 @@
 layout: post
 title: "Resurrecting Berlin-Staaken (1953): Rebuilding the Birthplace of Giant Airships in X-Plane 12"
 date: 2026-11-20 17:19:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

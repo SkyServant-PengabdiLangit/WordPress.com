@@ -2,6 +2,7 @@
 layout: post
 title: "Engineering Heavy Logistics: The Fictional Il-76-Inspired Strategic Airlifter"
 date: 2026-09-23 11:37:27
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

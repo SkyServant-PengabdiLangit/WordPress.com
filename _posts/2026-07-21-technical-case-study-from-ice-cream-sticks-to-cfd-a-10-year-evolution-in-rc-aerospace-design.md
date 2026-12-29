@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: From Ice Cream Sticks to CFD — A 10-Year Evolution in RC Aerospace Design"
 date: 2026-07-21 11:05:46
+wp_status: publish
 ---
 
 <!-- wp:heading -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Why Assets Ripping and re-sell then in online platform is a time bomb for Indie game developer bankruptcy"
 date: 2026-06-03 16:19:20
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

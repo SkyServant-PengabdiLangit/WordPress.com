@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Taming Metric Geometry for Digital Fabrication — The Metric Speed Square Layout Jig"
 date: 2026-08-02 08:54:30
+wp_status: publish
 ---
 
 <!-- wp:heading {"level":1} -->

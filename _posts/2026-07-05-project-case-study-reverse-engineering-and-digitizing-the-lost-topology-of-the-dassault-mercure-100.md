@@ -2,6 +2,7 @@
 layout: post
 title: "Project Case Study: Reverse-Engineering and Digitizing the Lost Topology of the Dassault Mercure 100"
 date: 2026-07-05 15:11:20
+wp_status: publish
 ---
 
 <!-- wp:heading -->

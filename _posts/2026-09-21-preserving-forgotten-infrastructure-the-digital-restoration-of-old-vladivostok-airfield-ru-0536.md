@@ -2,6 +2,7 @@
 layout: post
 title: "Preserving Forgotten Infrastructure: The Digital Restoration of Old Vladivostok Airfield (RU-0536)"
 date: 2026-09-21 19:20:05
+wp_status: publish
 ---
 
 <!-- wp:heading {"level":3} -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Resurrecting Berlin Tegel (EDDT): Reactivating Ghost Navdata &amp; Cold-War Heritage in X-Plane 12"
 date: 2026-10-31 16:34:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "The Engineering Ancestry: From Joe Sutter's \"Sports Car\" to the Speed Trim System"
 date: 2026-06-27 12:15:41
+wp_status: publish
 ---
 
 <!-- wp:heading {"style":{"typography":{"textAlign":"center"}}} -->

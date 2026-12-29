@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Feature: Fluid Dynamics and Empirical Calibration of the MD0550 Airspeed Sensor"
 date: 2026-06-15 14:04:04
+wp_status: publish
 ---
 
 <!-- wp:heading -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Preserving Aviation's Birthplaces in X-Plane 12: Johannisthal and Devau Airfields"
 date: 2026-09-13 21:47:06
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Resurrecting Berlin Tempelhof (EDDI): Reactivating an Alternate 2020 Operational Hub in X-Plane 12"
 date: 2026-11-08 16:31:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "The Hidden DMCA Wave of 2026: Why Your Old Digital Content is a Liability"
 date: 2026-06-05 21:46:01
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

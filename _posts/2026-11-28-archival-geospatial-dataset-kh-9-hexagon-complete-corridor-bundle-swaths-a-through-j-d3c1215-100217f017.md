@@ -2,6 +2,7 @@
 layout: post
 title: "Archival Geospatial Dataset: KH-9 HEXAGON Complete Corridor Bundle — Swaths A through J (D3C1215-100217F017)"
 date: 2026-11-28 13:24:40
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

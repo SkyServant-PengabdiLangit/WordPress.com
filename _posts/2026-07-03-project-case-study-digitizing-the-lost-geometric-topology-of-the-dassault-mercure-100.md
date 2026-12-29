@@ -2,6 +2,7 @@
 layout: post
 title: "Project Case Study: Digitizing the Lost Geometric Topology of the Dassault Mercure 100"
 date: 2026-07-03 14:01:37
+wp_status: publish
 ---
 
 <!-- wp:heading -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Uncovering the RAF VC-10 Series 1106's Secret Aerodynamics (Engineering Pack Edition)"
 date: 2026-07-25 21:58:17
+wp_status: publish
 ---
 
 <!-- wp:heading -->

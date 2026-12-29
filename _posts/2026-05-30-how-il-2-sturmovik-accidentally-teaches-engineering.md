@@ -2,6 +2,7 @@
 layout: post
 title: "How IL-2 Sturmovik Accidentally Teaches Engineering"
 date: 2026-05-30 21:40:55
+wp_status: publish
 ---
 
 <!-- wp:heading {"level":6} -->

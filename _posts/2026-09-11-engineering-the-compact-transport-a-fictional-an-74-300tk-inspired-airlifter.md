@@ -2,6 +2,7 @@
 layout: post
 title: "Engineering the Compact Transport: A Fictional An-74-300TK Inspired Airlifter"
 date: 2026-09-11 16:08:01
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Revolutionizing X-Plane 12 Surface Engineering: PBR Ground Polygons"
 date: 2026-10-23 15:00:34
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Coanda Utility: The Fictional An-72A-Inspired Twin-Jet STOL Transport"
 date: 2026-10-09 17:17:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Reverse-Engineering and Digitizing the Lost Topology of the PTDI R-2130 (PW6000 Edition)"
 date: 2026-07-15 09:46:19
+wp_status: publish
 ---
 
 <!-- wp:heading -->

@@ -2,6 +2,7 @@
 layout: post
 title: "KH-9 HEXAGON Swath D Released: Mapping the 1979 Havel Basin Around Rathenow and Westhavelland (D3C1215-100217F017_d.tif)"
 date: 2026-11-30 13:03:03
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

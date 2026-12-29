@@ -2,6 +2,7 @@
 layout: post
 title: "Reconstructing Nusantara (WALK): Fixing Spatial Shifts and Forest Hydrology in X-Plane 12"
 date: 2026-10-27 14:50:22
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

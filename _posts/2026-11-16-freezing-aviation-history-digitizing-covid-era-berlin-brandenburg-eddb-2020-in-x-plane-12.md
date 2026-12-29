@@ -2,6 +2,7 @@
 layout: post
 title: "Freezing Aviation History: Digitizing COVID-Era Berlin Brandenburg (EDDB 2020) in X-Plane 12"
 date: 2026-11-16 16:26:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

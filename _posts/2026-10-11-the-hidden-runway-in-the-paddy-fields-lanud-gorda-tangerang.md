@@ -2,6 +2,7 @@
 layout: post
 title: "The Hidden Runway in the Paddy Fields: Lanud Gorda (Tangerang)"
 date: 2026-10-11 20:36:23
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

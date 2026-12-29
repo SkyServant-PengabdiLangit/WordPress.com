@@ -2,6 +2,7 @@
 layout: post
 title: "Why Some Aircraft Look Aerodynamically Wrong, Yet Still Fly"
 date: 2026-05-24 13:40:46
+wp_status: publish
 ---
 
 <!-- wp:heading {"level":3} -->

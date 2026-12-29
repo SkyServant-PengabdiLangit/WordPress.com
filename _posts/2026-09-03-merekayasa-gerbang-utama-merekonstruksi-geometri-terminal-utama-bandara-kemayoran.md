@@ -2,6 +2,7 @@
 layout: post
 title: "Merekayasa Gerbang Utama: Merekonstruksi Geometri Terminal Utama Bandara Kemayoran"
 date: 2026-09-03 12:23:33
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Case Study: Analyzing Real-World Sensor Drift and Hysteresis in Arduino Load Cell Projects"
 date: 2026-06-13 14:40:40
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

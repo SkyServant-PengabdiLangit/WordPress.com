@@ -2,6 +2,7 @@
 layout: post
 title: "Spatial Preservation: Restoring Minsk-1 Airport (UMMM) in X-Plane 12"
 date: 2026-09-29 23:06:25
+wp_status: publish
 ---
 
 <!-- wp:heading {"level":3} -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Project Showcase: Digitally Reviving the IPTN N-2130 Jetliner in 3D CAD"
 date: 2026-06-11 12:29:54
+wp_status: publish
 ---
 
 <!-- wp:heading -->

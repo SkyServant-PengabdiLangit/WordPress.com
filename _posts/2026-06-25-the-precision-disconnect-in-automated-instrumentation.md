@@ -2,6 +2,7 @@
 layout: post
 title: "The Precision Disconnect in Automated Instrumentation"
 date: 2026-06-25 12:45:13
+wp_status: publish
 ---
 
 <!-- wp:paragraph {"align":"justify","className":"has-text-align-justify","style":{"typography":{"textAlign":"justify"}}} -->

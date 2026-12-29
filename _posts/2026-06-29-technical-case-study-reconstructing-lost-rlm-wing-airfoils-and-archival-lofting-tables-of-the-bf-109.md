@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Reconstructing Lost RLM Wing Airfoils and Archival Lofting Tables of the Bf 109"
 date: 2026-06-29 18:05:55
+wp_status: publish
 ---
 
 <!-- wp:heading -->

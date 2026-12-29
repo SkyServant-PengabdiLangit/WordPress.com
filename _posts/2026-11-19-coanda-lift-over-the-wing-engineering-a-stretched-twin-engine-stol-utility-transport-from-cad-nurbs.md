@@ -2,6 +2,7 @@
 layout: post
 title: "Coanda Lift Over the Wing: Engineering a Stretched Twin-Engine STOL Utility Transport from CAD/NURBS"
 date: 2026-11-19 16:27:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

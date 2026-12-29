@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Parametric CAD Surface Lofting &amp; Real-Time Topology Optimization for Non-IP Ground-Effect Vehicle Assets"
 date: 2026-08-14 17:33:53
+wp_status: publish
 ---
 
 <!-- wp:heading -->

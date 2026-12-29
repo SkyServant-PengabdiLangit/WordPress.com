@@ -2,6 +2,7 @@
 layout: post
 title: "Why Soviet Aviation Is Completely Fascinating"
 date: 2026-06-01 20:36:34
+wp_status: publish
 ---
 
 <!-- wp:quote -->

@@ -2,6 +2,7 @@
 layout: post
 title: "The Forgotten Rotary Bastion: Restoring Lake Springs Heliport (Ozerne Klyuchi)"
 date: 2026-10-03 16:09:57
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

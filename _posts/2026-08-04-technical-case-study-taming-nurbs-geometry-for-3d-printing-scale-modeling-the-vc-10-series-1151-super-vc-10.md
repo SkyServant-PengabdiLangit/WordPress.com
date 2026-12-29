@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Taming NURBS Geometry for 3D Printing &amp; Scale Modeling — The VC-10 Series 1151 (Super VC-10)"
 date: 2026-08-04 14:56:16
+wp_status: publish
 ---
 
 <!-- wp:heading -->

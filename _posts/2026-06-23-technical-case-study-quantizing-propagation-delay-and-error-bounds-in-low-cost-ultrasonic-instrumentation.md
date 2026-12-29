@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Quantizing Propagation Delay and Error Bounds in low-cost Ultrasonic Instrumentation"
 date: 2026-06-23 13:06:07
+wp_status: publish
 ---
 
 <!-- wp:heading -->

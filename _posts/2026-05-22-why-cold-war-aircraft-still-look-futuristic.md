@@ -2,6 +2,7 @@
 layout: post
 title: "Why Cold War Aircraft Still Look Futuristic"
 date: 2026-05-22 08:32:33
+wp_status: publish
 ---
 
 <!-- wp:heading {"level":3} -->

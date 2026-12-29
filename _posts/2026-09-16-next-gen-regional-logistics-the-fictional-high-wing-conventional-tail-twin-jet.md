@@ -2,6 +2,7 @@
 layout: post
 title: "Next-Gen Regional Logistics: The Fictional High-Wing Conventional-Tail Twin-Jet"
 date: 2026-09-16 04:12:03
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

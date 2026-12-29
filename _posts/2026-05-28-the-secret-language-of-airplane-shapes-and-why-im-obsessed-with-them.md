@@ -2,6 +2,7 @@
 layout: post
 title: "The Secret Language of Airplane Shapes (And Why I’m Obsessed With Them)"
 date: 2026-05-28 20:08:34
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

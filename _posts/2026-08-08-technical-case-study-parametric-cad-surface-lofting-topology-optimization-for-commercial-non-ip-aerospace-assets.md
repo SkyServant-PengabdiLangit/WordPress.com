@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Parametric CAD Surface Lofting &amp; Topology Optimization for Commercial Non-IP Aerospace Assets"
 date: 2026-08-08 19:17:40
+wp_status: publish
 ---
 
 <!-- wp:heading -->

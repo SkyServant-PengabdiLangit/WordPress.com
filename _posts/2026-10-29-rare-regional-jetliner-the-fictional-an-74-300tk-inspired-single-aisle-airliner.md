@@ -2,6 +2,7 @@
 layout: post
 title: "Rare Regional Jetliner: The Fictional An-74-300TK-Inspired Single-Aisle Airliner"
 date: 2026-10-29 17:15:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

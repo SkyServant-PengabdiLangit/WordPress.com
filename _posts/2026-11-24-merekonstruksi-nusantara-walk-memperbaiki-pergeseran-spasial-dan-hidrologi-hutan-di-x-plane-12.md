@@ -2,6 +2,7 @@
 layout: post
 title: "Merekonstruksi Nusantara (WALK): Memperbaiki Pergeseran Spasial dan Hidrologi Hutan di X-Plane 12"
 date: 2026-11-24 11:20:38
+wp_status: publish
 ---
 
 <!-- wp:paragraph {"anchor":"p-rc_c8862dd9416cc804-508"} -->

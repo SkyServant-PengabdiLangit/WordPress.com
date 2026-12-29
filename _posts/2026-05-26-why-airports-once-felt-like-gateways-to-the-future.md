@@ -2,6 +2,7 @@
 layout: post
 title: "Why Airports Once Felt Like Gateways to the Future"
 date: 2026-05-26 20:18:27
+wp_status: publish
 ---
 
 <!-- wp:heading {"level":6} -->

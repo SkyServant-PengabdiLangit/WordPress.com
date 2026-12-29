@@ -2,6 +2,7 @@
 layout: post
 title: "Apex Logistics: The Fictional An-225-Inspired Super-Heavy Transport"
 date: 2026-09-27 19:17:33
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

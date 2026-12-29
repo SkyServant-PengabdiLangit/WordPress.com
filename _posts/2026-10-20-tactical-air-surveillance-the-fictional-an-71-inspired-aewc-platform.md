@@ -2,6 +2,7 @@
 layout: post
 title: "Tactical Air Surveillance: The Fictional An-71-Inspired AEW&amp;C Platform"
 date: 2026-10-20 23:07:45
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

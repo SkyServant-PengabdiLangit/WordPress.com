@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Parametric CAD Surface Lofting &amp; Real-Time Topology Optimization for Non-IP Tri-Jet Widebody Assets"
 date: 2026-08-12 12:12:39
+wp_status: publish
 ---
 
 <!-- wp:heading -->

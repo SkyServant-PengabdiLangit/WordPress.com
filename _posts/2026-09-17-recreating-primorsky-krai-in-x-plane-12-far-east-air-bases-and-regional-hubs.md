@@ -2,6 +2,7 @@
 layout: post
 title: "Recreating Primorsky Krai in X-Plane 12: Far East Air Bases and Regional Hubs"
 date: 2026-09-17 12:15:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

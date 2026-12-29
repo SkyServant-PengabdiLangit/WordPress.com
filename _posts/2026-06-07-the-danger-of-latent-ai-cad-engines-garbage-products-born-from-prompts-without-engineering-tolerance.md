@@ -2,6 +2,7 @@
 layout: post
 title: "The Danger of Latent AI CAD Engines: Garbage Products Born from Prompts Without Engineering Tolerance"
 date: 2026-06-07 20:21:53
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Taming CAD Topology for Visual Workflows — The RAF VC-10 Series 1106 Blender Artist Pack"
 date: 2026-07-31 08:49:54
+wp_status: publish
 ---
 
 <!-- wp:heading -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Reconstructing a Lost Airport in a Digital World: The Story of Kemayoran"
 date: 2026-08-29 23:26:35
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

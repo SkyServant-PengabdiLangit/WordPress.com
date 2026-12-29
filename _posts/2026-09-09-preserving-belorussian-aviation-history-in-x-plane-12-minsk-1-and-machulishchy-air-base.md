@@ -2,6 +2,7 @@
 layout: post
 title: "Preserving Belorussian Aviation History in X-Plane 12 — Minsk-1 and Machulishchy Air Base"
 date: 2026-09-09 15:13:43
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

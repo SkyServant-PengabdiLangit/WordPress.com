@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Parametric CAD Reconstruction &amp; Aerodynamic Modeling of the Vickers Super VC-10 (Series 1151)"
 date: 2026-08-07 15:10:11
+wp_status: publish
 ---
 
 <!-- wp:heading -->

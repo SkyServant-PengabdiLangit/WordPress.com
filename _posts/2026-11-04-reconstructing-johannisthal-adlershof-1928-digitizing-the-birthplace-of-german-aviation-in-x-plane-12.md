@@ -2,6 +2,7 @@
 layout: post
 title: "Reconstructing Johannisthal-Adlershof (1928): Digitizing the Birthplace of German Aviation in X-Plane 12"
 date: 2026-11-04 16:22:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

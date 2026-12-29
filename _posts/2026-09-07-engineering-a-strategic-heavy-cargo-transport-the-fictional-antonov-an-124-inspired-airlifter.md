@@ -2,6 +2,7 @@
 layout: post
 title: "Engineering a Strategic Heavy Cargo Transport — The Fictional Antonov An-124 Inspired Airlifter"
 date: 2026-09-07 13:17:58
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

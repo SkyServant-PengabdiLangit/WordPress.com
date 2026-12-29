@@ -2,6 +2,7 @@
 layout: post
 title: "Resurrecting RAF Gatow (1953): Digitizing Berlin’s Cold War Air Corridor Gateway in X-Plane 12"
 date: 2026-11-12 16:45:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

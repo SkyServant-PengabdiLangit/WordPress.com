@@ -2,6 +2,7 @@
 layout: post
 title: "Aerodynamics First, CAD Later: Why CFD is the Ultimate Foundation for Aircraft Designers"
 date: 2026-06-09 19:36:31
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

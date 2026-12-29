@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Parametric CAD Surface Lofting &amp; Real-Time Topology Optimization for Non-IP Airborne Early Warning &amp; Control (AWACS) Aircraft Assets"
 date: 2026-08-27 21:34:18
+wp_status: publish
 ---
 
 <!-- wp:heading -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Modernizing Commercial Fleets: The Fictional A321-Inspired Stretched Jetliner"
 date: 2026-09-19 16:20:01
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

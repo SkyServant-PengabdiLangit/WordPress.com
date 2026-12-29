@@ -2,6 +2,7 @@
 layout: post
 title: "Rugged Regional Utility: The Fictional An-32 Jet-Inspired Cargo Transport"
 date: 2026-11-02 10:33:48
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

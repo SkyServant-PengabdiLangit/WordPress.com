@@ -2,6 +2,7 @@
 layout: post
 title: "Sea-Skimming Transit: The Fictional Ekranoplan-Inspired Ground-Effect Vehicle (GEV)"
 date: 2026-11-22 16:34:00
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

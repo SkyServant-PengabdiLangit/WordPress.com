@@ -2,6 +2,7 @@
 layout: post
 title: "High-Capacity Narrowbody: The Fictional A321-Inspired Twin-Engine Jetliner"
 date: 2026-11-06 22:00:34
+wp_status: publish
 ---
 
 <!-- wp:paragraph -->

@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Parametric CAD Surface Lofting &amp; Real-Time Mesh Optimization for Non-IP Twin-Jet Aircraft Assets"
 date: 2026-08-10 13:57:22
+wp_status: publish
 ---
 
 <!-- wp:heading -->

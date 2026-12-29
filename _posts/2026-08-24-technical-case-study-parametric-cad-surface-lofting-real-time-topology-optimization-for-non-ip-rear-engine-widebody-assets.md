@@ -2,6 +2,7 @@
 layout: post
 title: "Technical Case Study: Parametric CAD Surface Lofting &amp; Real-Time Topology Optimization for Non-IP Rear-Engine Widebody Assets"
 date: 2026-08-24 11:51:58
+wp_status: publish
 ---
 
 <!-- wp:heading -->
