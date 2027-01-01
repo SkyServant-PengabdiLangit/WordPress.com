@@ -83,5 +83,5 @@ theme: minima
 baseurl: "/WordPress.com"
 url: "https://skyservant-pengabdilangit.github.io"
 description: ""
-future: true
+# future: true
 
