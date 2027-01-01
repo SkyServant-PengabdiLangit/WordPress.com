@@ -1,0 +1,55 @@
+name: Replace WordPress.com Links in Markdown
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '**.md'
+
+permissions:
+  contents: write
+
+jobs:
+  replace-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Rewrite WordPress URLs in all .md files
+        run: |
+          python3 - << 'EOF'
+          import re
+          from pathlib import Path
+
+          # Matches http/https, optional i0-i3.wp.com proxy, and trailing slash
+          pattern = re.compile(
+              r'https?://(?:i\d\.wp\.com/)?servantoftheskies\.wordpress\.com/?'
+          )
+          replacement = 'https://skyservant-pengabdilangit.github.io/WordPress.com/'
+
+          updated = 0
+          for md in Path('.').rglob('*.md'):
+              if '.git' in md.parts:
+                  continue
+              text = md.read_text(encoding='utf-8')
+              new_text = pattern.sub(replacement, text)
+              if new_text != text:
+                  md.write_text(new_text, encoding='utf-8')
+                  updated += 1
+                  print(f'Updated: {md}')
+
+          print(f'Done. Total .md files updated: {updated}')
+          EOF
+
+      - name: Commit updated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add '*.md'
+          git diff --cached --quiet || (git commit -m "Replace servantoftheskies.wordpress.com links with GitHub Pages URL" && git push)
