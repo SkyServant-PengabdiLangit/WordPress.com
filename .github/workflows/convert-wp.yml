@@ -78,9 +78,9 @@ jobs:
           git commit -m "Import published, scheduled, and draft posts from WordPress XML" || echo "No changes to commit"
           git push
           
-title: Servant of the Skies
-theme: minima
-baseurl: "/WordPress.com"
-url: "https://skyservant-pengabdilangit.github.io"
-description: ""
-future: true
+# title: Servant of the Skies
+# theme: minima
+# baseurl: "/WordPress.com"
+# url: "https://skyservant-pengabdilangit.github.io"
+# description: ""
+# future: true
