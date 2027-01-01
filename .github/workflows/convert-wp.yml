@@ -36,6 +36,11 @@ jobs:
           channel = root.find("channel")
           counts = {"publish": 0, "future": 0, "draft": 0}
 
+          wp_url_re = re.compile(
+              r"https?://(?:i\d\.wp\.com/)?servantoftheskies\.wordpress\.com/wp-content/uploads/"
+          )
+          pages_uploads = "https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/"
+
           for item in channel.findall("item"):
               post_type = item.findtext("wp:post_type", "", ns)
               status = item.findtext("wp:status", "", ns)
@@ -45,6 +50,8 @@ jobs:
               title = (item.findtext("title") or "Untitled").strip()
               safe_title = title.replace('"', '\\"')
               content = item.findtext("content:encoded", "", ns) or ""
+              content = wp_url_re.sub(pages_uploads, content)
+
               date_str = item.findtext("wp:post_date", "", ns) or "2020-01-01 00:00:00"
               date_part = date_str.split(" ")[0]
               if not re.match(r"^\d{4}-\d{2}-\d{2}$", date_part):
@@ -77,11 +84,10 @@ jobs:
           git add _posts
           git commit -m "Import published, scheduled, and draft posts from WordPress XML" || echo "No changes to commit"
           git push
-          
-title: Servant of the Skies
-theme: minima
-baseurl: "/WordPress.com"
-url: "https://skyservant-pengabdilangit.github.io"
-description: ""
-# future: true
 
+# title: Servant of the Skies
+# theme: minima
+# baseurl: "/WordPress.com"
+# url: "https://skyservant-pengabdilangit.github.io"
+# description: ""
+# future: true
