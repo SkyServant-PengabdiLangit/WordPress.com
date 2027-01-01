@@ -18,7 +18,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":775,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1pxd_thnkkcyongutaeq-lg.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-775" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1pxd_thnkkcyongutaeq-lg.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-775" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -26,7 +26,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":778,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1rozd3sbj3wcq_cypyvrzxw.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-778" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1rozd3sbj3wcq_cypyvrzxw.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-778" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -46,7 +46,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":773,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1rixa9j5qc0utaz9pqgazjq.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-773" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1rixa9j5qc0utaz9pqgazjq.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-773" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:code {"tokenizedLines":[[["WyBTQ0jDlk5FRkVMRCAoU1hGKSBMRUdBQ1kgXSAgICAgICAgICAgICBbIEVEREIgMjAyMCBDT1ZJRCBGUkVFWkUgXQ=="]],[["ICBOb3J0aCBSdW53YXkgU3lzdGVtICgwN0wvMjVSKSAgICAgICAgICAgR2F0ZXdheSBCYXNlbGluZSBJbnRlZ3JhdGlvbg=="]],[["ICDilJzilIDilIAgT2xkIFRlcm1pbmFsIDUgT3BlcmF0aW9ucyAgICAgICAgICAg4pSc4pSA4pSAIFJ1bndheSAwN1IvMjVMIEFjdGl2YXRpb24="]],[["ICDilJzilIDilIAgVW5jYWxpYnJhdGVkIFRheGl3YXlzICAgICAgICAgICAgICAg4pSc4pSA4pSAIEdyb3VuZGVkIEFpcmxpbmUgUm93IFN0b3JhZ2U="]],[["ICDilJTilIDilIAgTGVnYWN5IE5hdmRhdGEgR2VvbWV0cnkgICAgICAgICAgICAg4pSU4pSA4pSAIEhpZ2gtUmVzIEdlb0Jhc2lzLUJCIE9ydGhvcw=="]],[[""]]]} -->
@@ -68,7 +68,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":770,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1jehoyvf2ozoaktrgq58fjg.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-770" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1jehoyvf2ozoaktrgq58fjg.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-770" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -84,7 +84,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":777,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1kpq7qxewvdx-iscdd0bl2w.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-777" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1kpq7qxewvdx-iscdd0bl2w.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-777" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -96,7 +96,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":772,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1qntr8gcwpb7m3x5bwpj-q.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-772" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1qntr8gcwpb7m3x5bwpj-q.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-772" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:code {"tokenizedLines":[[["WyBBUkNISVZBTCAyMDIwIE9SVEhPUEhPVE8gXSAgICAgICAgICAgWyBYUDEyIEdBVEVXQVkgRElHSVRBTCBUV0lOIF0="]],[["ICBHZW9CYXNpcyAyMDIwIFN1cnZleSBSYXN0ZXIgICAgICAgICAgICBXRUQgVmVjdG9yICYgUGh5c2ljcyBBbGlnbm1lbnQ="]],[["ICDilJzilIDilIAgUGFya2VkIEZsZWV0IE9ydGhvIExpbmVzICAgICAgICAgICDilJzilIDilIAgWC1QbGFuZSBTY2VuZXJ5IEdhdGV3YXkgRm91bmRhdGlvbg=="]],[["ICDilJzilIDilIAgSGlnaC1SZXMgQXByb24gVGV4dHVyZXMgICAgICAgICAgICDilJzilIDilIAgUmUtUm91dGVkIFRheGl3YXkgQVRDIEdlb21ldHJ5"]],[["ICDilJTilIDilIAgQ3VzdG9tIFBlcmltZXRlciBNYXNraW5nICAgICAgICAgICDilJTilIDilIAgRHJhZy1hbmQtRHJvcCBaZXJvIERlcGVuZGVuY3k="]],[[""]]]} -->
@@ -118,7 +118,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":780,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1ww80bti5slrm2qfob1_ssg.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-780" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1ww80bti5slrm2qfob1_ssg.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-780" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -130,7 +130,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":774,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/16b91pm33xgyymxlqmzkrwg.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-774" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/16b91pm33xgyymxlqmzkrwg.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-774" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -152,7 +152,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":779,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1a46f5tq3fcxsuvwccm16kg.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-779" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1a46f5tq3fcxsuvwccm16kg.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-779" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -243,7 +243,7 @@ SCENERY_PACK Global Scenery/Global Airports/
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":776,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1mmzzyioggt2pysgzte35aa.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-776" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1mmzzyioggt2pysgzte35aa.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-776" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image --></blockquote>
 <!-- /wp:quote -->
 
@@ -260,7 +260,7 @@ SCENERY_PACK Global Scenery/Global Airports/
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":771,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/19ur20qaxnurny2na_-cswa.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-771" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/19ur20qaxnurny2na_-cswa.png" alt="image of EDDB 2020 Orthophoto by OKB-1 Creative Design Bureau in X-Plane 12" class="wp-image-771" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/alulg" rel="noopener" target="_blank"><strong>EDDB 2020 Orthophoto by</strong> <strong>OKB-1 Creative Design Bureau</strong></a> <strong>in X-plane&nbsp;12</strong></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

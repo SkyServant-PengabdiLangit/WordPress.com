@@ -47,9 +47,9 @@ wp_status: publish
 <p class="has-text-align-justify">As we explored in Part 1, Boeing was caught in a brutal competitive bottleneck. To match the fuel efficiency of the Airbus A320neo, they had to retroactively fit the massive, high-diameter CFM-LEAP engine onto the 737’s historic, low-slung 1960s airframe.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:embed {"url":"https://servantoftheskies.wordpress.com/2026/06/21/the-mechatronics-oversight-how-the-737-max-upgraded-an-engine-and-broke-a-flight-model/","type":"wp-embed","providerNameSlug":"servant-of-the-skies-pengabdi-langit"} -->
+<!-- wp:embed {"url":"https://skyservant-pengabdilangit.github.io/WordPress.com/2026/06/21/the-mechatronics-oversight-how-the-737-max-upgraded-an-engine-and-broke-a-flight-model/","type":"wp-embed","providerNameSlug":"servant-of-the-skies-pengabdi-langit"} -->
 <figure class="wp-block-embed is-type-wp-embed is-provider-servant-of-the-skies-pengabdi-langit wp-block-embed-servant-of-the-skies-pengabdi-langit"><div class="wp-block-embed__wrapper">
-https://servantoftheskies.wordpress.com/2026/06/21/the-mechatronics-oversight-how-the-737-max-upgraded-an-engine-and-broke-a-flight-model/
+https://skyservant-pengabdilangit.github.io/WordPress.com/2026/06/21/the-mechatronics-oversight-how-the-737-max-upgraded-an-engine-and-broke-a-flight-model/
 </div></figure>
 <!-- /wp:embed -->
 

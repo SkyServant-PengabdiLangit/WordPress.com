@@ -18,7 +18,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":875,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1hcziwk86pr07i4fxcd2u4w.png" alt="image of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Long Stretch Full Swath" class="wp-image-875" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Long Stretch Full&nbsp;Swath</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1hcziwk86pr07i4fxcd2u4w.png" alt="image of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Long Stretch Full Swath" class="wp-image-875" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Long Stretch Full&nbsp;Swath</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -26,7 +26,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":873,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/17lsbbaz0-d7njjhmjsk3bg.png" alt="image of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 a tile" class="wp-image-873" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 a&nbsp;tile</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/17lsbbaz0-d7njjhmjsk3bg.png" alt="image of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 a tile" class="wp-image-873" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 a&nbsp;tile</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -66,7 +66,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":871,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1rk5icq4qqbompcx-h4d52g.png" alt="image of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 b tile" class="wp-image-871" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 b&nbsp;tile</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1rk5icq4qqbompcx-h4d52g.png" alt="image of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 b tile" class="wp-image-871" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 b&nbsp;tile</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -96,7 +96,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":872,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1w0ufeg9jq0ffvl9veygtjw.png" alt="image of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 c tile" class="wp-image-872" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 c&nbsp;tile</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1w0ufeg9jq0ffvl9veygtjw.png" alt="image of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 c tile" class="wp-image-872" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 c&nbsp;tile</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -126,7 +126,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":860,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1-bboqyewggkfy6midbmv2q.png" alt="geotif of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Long Stretch Full Swath" class="wp-image-860" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Long Stretch Full&nbsp;Swath</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1-bboqyewggkfy6midbmv2q.png" alt="geotif of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Long Stretch Full Swath" class="wp-image-860" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Long Stretch Full&nbsp;Swath</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -140,7 +140,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":870,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1jvabepjrnaymuabnjomf6q.png" alt="image of HEXAGON KH-9 1979 USGS DDR f tile" class="wp-image-870" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR f&nbsp;tile</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1jvabepjrnaymuabnjomf6q.png" alt="image of HEXAGON KH-9 1979 USGS DDR f tile" class="wp-image-870" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR f&nbsp;tile</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -154,7 +154,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":879,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/14j5sncfrdaro1och5apfha.png" alt="image of HEXAGON KH-9 1979 USGS DDR i tile" class="wp-image-879" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR i&nbsp;tile</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/14j5sncfrdaro1och5apfha.png" alt="image of HEXAGON KH-9 1979 USGS DDR i tile" class="wp-image-879" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR i&nbsp;tile</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -168,7 +168,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":874,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1jcc2-lal_xwz6v_pd5f6xa.png" alt="image of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 d tile" class="wp-image-874" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 d&nbsp;tile</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1jcc2-lal_xwz6v_pd5f6xa.png" alt="image of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 d tile" class="wp-image-874" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 d&nbsp;tile</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -202,7 +202,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":880,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1bfe_ontqg8-9xinxn8tunq.png" alt="image of HEXAGON KH-9 1979 USGS DDR e tile" class="wp-image-880" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR e&nbsp;tile</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1bfe_ontqg8-9xinxn8tunq.png" alt="image of HEXAGON KH-9 1979 USGS DDR e tile" class="wp-image-880" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR e&nbsp;tile</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -214,7 +214,7 @@ wp_status: publish
 <!-- /wp:table -->
 
 <!-- wp:image {"id":878,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1hkojv9juffb_owyqw0b4pg.png" alt="image of HEXAGON KH-9 1979 USGS DDR g tile" class="wp-image-878" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR g&nbsp;tile</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1hkojv9juffb_owyqw0b4pg.png" alt="image of HEXAGON KH-9 1979 USGS DDR g tile" class="wp-image-878" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR g&nbsp;tile</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -226,7 +226,7 @@ wp_status: publish
 <!-- /wp:table -->
 
 <!-- wp:image {"id":877,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1wkr5yt-0izmxrytgxx27pw.png" alt="image of HEXAGON KH-9 1979 USGS DDR h tile" class="wp-image-877" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR h&nbsp;tile</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1wkr5yt-0izmxrytgxx27pw.png" alt="image of HEXAGON KH-9 1979 USGS DDR h tile" class="wp-image-877" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR h&nbsp;tile</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -240,7 +240,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":867,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1ps1uaikt-gdnju5me1oacw.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath A" class="wp-image-867" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;A</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1ps1uaikt-gdnju5me1oacw.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath A" class="wp-image-867" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;A</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -250,7 +250,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":864,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1cvk7iniml259ute1g-xoaq.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath A" class="wp-image-864" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;B</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1cvk7iniml259ute1g-xoaq.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath A" class="wp-image-864" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;B</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -260,7 +260,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":869,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1a4uxce3jsoqu2jklsn2opg.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath C" class="wp-image-869" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;C</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1a4uxce3jsoqu2jklsn2opg.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath C" class="wp-image-869" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;C</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -270,7 +270,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":862,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1sibwnlnx-dhohvrw64gasg.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath D" class="wp-image-862" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;D</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1sibwnlnx-dhohvrw64gasg.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath D" class="wp-image-862" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;D</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -280,7 +280,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":865,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1q7fybexukxjzgq4kgpaa0g.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath E" class="wp-image-865" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;E</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1q7fybexukxjzgq4kgpaa0g.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath E" class="wp-image-865" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;E</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -290,7 +290,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":868,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1vpq98ie0cndphhx32d-qeq.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath F" class="wp-image-868" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;F</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1vpq98ie0cndphhx32d-qeq.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath F" class="wp-image-868" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;F</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -300,7 +300,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":866,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/16uddbovid9u2ju9eww9pzw.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath G" class="wp-image-866" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;G</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/16uddbovid9u2ju9eww9pzw.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath G" class="wp-image-866" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;G</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -310,7 +310,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":863,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1hju0v9zfnsw3ofkgxnfpug.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath H" class="wp-image-863" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;H</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1hju0v9zfnsw3ofkgxnfpug.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath H" class="wp-image-863" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;H</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -320,7 +320,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":861,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1k3-ongu9iwxpgdmyucdm9w.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath I" class="wp-image-861" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;I</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1k3-ongu9iwxpgdmyucdm9w.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath I" class="wp-image-861" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;I</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -330,7 +330,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":876,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1y4awxtlfyfkvuta76jzzpq.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath J" class="wp-image-876" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;J</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1y4awxtlfyfkvuta76jzzpq.jpeg" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath J" class="wp-image-876" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Georeferenced Swath&nbsp;J</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -342,7 +342,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":881,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1clh_g2qjbd-jarjxmkresw.png" alt="image of HEXAGON KH-9 1979 USGS DDR j tile" class="wp-image-881" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR j&nbsp;tile</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1clh_g2qjbd-jarjxmkresw.png" alt="image of HEXAGON KH-9 1979 USGS DDR j tile" class="wp-image-881" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR j&nbsp;tile</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -372,7 +372,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":875,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1hcziwk86pr07i4fxcd2u4w.png" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Long Stretch Full Swath" class="wp-image-875" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Long Stretch Full&nbsp;Swath</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1hcziwk86pr07i4fxcd2u4w.png" alt="geotiff of HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Long Stretch Full Swath" class="wp-image-875" /><figcaption class="wp-element-caption"><a href="https://creativedesigns840.gumroad.com/l/uhwffl" target="_blank">HEXAGON KH-9 1979 USGS DDR D3C1215–100217F017 Long Stretch Full&nbsp;Swath</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->

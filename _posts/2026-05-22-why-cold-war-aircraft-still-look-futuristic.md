@@ -22,7 +22,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":24,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/05/screenshot-2026-04-26-222305.png?w=818" alt="" class="wp-image-24" /></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/05/screenshot-2026-04-26-222305.png?w=818" alt="" class="wp-image-24" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -34,7 +34,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":25,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/05/screenshot-2026-04-26-222139.png?w=938" alt="" class="wp-image-25" /></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/05/screenshot-2026-04-26-222139.png?w=938" alt="" class="wp-image-25" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -54,7 +54,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":27,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/05/screenshot-2026-04-27-223833.png?w=986" alt="" class="wp-image-27" /></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/05/screenshot-2026-04-27-223833.png?w=986" alt="" class="wp-image-27" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -74,7 +74,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":29,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/05/screenshot-2026-04-26-220235.png?w=910" alt="" class="wp-image-29" /></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/05/screenshot-2026-04-26-220235.png?w=910" alt="" class="wp-image-29" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

@@ -14,7 +14,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":799,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1bewstj8ube7j_zvu8iqina.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-799" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1bewstj8ube7j_zvu8iqina.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-799" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -34,7 +34,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":798,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1untajvrjhhytgaml-k9owa.png" alt="map of Berlin Staaken in X-Plane 12 available here" class="wp-image-798" /><figcaption class="wp-element-caption">Map of Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1untajvrjhhytgaml-k9owa.png" alt="map of Berlin Staaken in X-Plane 12 available here" class="wp-image-798" /><figcaption class="wp-element-caption">Map of Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:code {"tokenizedLines":[[["WyAxOTE1IFpFUFBFTElOIEVSQSBdICAgICAgICAgICAgICAgICBbIDE5NTMgQ09MRCBXQVIgU0VDVE9SIEJPUkRFUiBd"]],[["ICBSaWdpZCBBaXJzaGlwIFNoZWQgQ29uc3RydWN0aW9uICAgICAgIERpdmlkZWQgQ29udHJvbCAmIFJlZGxpbmUgQm91bmRhcmllcw=="]],[["ICDilJzilIDilIAgTHVmdHNjaGlmZmJhdSBaZXBwZWxpbiBTaGVkcyAgICAgIOKUnOKUgOKUgCBFYXN0L1dlc3QgU2VjdG9yIEJ1ZmZlciBab25l"]],[["ICDilJzilIDilIAgR2lhbnQgUi1QbGFuZSBCb21iZXJzIChTdGFha2VuKSAgIOKUnOKUgOKUgCBQYXJhbGxlbCBHcmFzcy9UdXJmIFZlY3RvcnM="]],[["ICDilJTilIDilIAgRmlsbSBTdHVkaW8gR29sZGVuIEVyYSAoMTkyMHMpICAgIOKUlOKUgOKUgCBBY3RpdmUgTkRCIEFwcHJvYWNoIENvcnJpZG9ycw=="]],[[""]]]} -->
@@ -56,7 +56,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":800,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1uadovuf4jgvxt64nug42za.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-800" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1uadovuf4jgvxt64nug42za.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-800" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -82,7 +82,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":803,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1zgyzsnqzshw8ob1g2bmmbq.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-803" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1zgyzsnqzshw8ob1g2bmmbq.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-803" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -98,7 +98,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":802,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1d4m2ddy-e-aouly2k4azyq.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-802" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1d4m2ddy-e-aouly2k4azyq.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-802" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -110,7 +110,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":801,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1873zsci1icel3su-5mmfwa.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-801" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1873zsci1icel3su-5mmfwa.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-801" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:code {"tokenizedLines":[[["WyBBUkNISVZBTCAxOTUzIE9SVEhPUEhPVE8gXSAgICAgICAgICAgWyBYUDEyIEdFT1JFRkVSRU5DRUQgRElHSVRBTCBUV0lOIF0="]],[["ICBHZW9CYXNpcyBBcmNoaXZhbCBTdXJ2ZXkgICAgICAgICAgICAgICBXRUQgVmVjdG9yICYgUGh5c2ljcyBMYXllcmluZw=="]],[["ICDilJzilIDilIAgWmVwcGVsaW4gU2hlZCBGb290cHJpbnQgQW5jaG9ycyAgICDilJzilIDilIAgTmF0aXZlIExhbWluYXIgM0QgQXNzZXQgSW50ZWdyYXRpb24="]],[["ICDilJzilIDilIAgMTk1MyBUdXJmICYgUGF2ZWQgU3RyaXAgR2VvbWV0cnkgICDilJzilIDilIAgMTAwJSBUaGVybWFsICYgRnJhbWUgT3B0aW1pemF0aW9u"]],[["ICDilJTilIDilIAgSGlzdG9yaWNhbCBCb3VuZGFyeSBBbGlnbm1lbnQgICAgICDilJTilIDilIAgRHJhZy1hbmQtRHJvcCBJbnN0YWxsYXRpb24="]],[[""]]]} -->
@@ -132,7 +132,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":804,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1sr8-oi_oofeic36e3k3jaq.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-804" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1sr8-oi_oofeic36e3k3jaq.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-804" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -154,7 +154,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":805,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/10k8t4egqn2srzsqto0korq.png" alt="map of Berlin Staaken in X-Plane 12 available here" class="wp-image-805" /><figcaption class="wp-element-caption">in-game footage of Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/10k8t4egqn2srzsqto0korq.png" alt="map of Berlin Staaken in X-Plane 12 available here" class="wp-image-805" /><figcaption class="wp-element-caption">in-game footage of Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -176,7 +176,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":806,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1flrvigr7mb1ps3xqs_mkzg.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-806" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1flrvigr7mb1ps3xqs_mkzg.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-806" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -224,7 +224,7 @@ SCENERY_PACK Global Scenery/Global Airports/
 <!-- /wp:list -->
 
 <!-- wp:image {"id":809,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1xmv3fk3we2bm_52odwsgkq.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-809" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1xmv3fk3we2bm_52odwsgkq.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-809" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:quote -->
@@ -246,7 +246,7 @@ SCENERY_PACK Global Scenery/Global Airports/
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":808,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/16mucbcxwknkhz8j9b7j5iq.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-808" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/16mucbcxwknkhz8j9b7j5iq.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-808" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -268,5 +268,5 @@ SCENERY_PACK Global Scenery/Global Airports/
 <!-- /wp:list -->
 
 <!-- wp:image {"id":807,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/11/1kotcwoi-2t7zx9pphz59ya.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-807" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/11/1kotcwoi-2t7zx9pphz59ya.png" alt="image of Berlin Staaken in X-Plane 12 available here" class="wp-image-807" /><figcaption class="wp-element-caption">Berlin Staaken in X-Plane 12 available <a href="https://ko-fi.com/s/68affec7e2" rel="noopener" target="_blank">here</a></figcaption></figure>
 <!-- /wp:image -->

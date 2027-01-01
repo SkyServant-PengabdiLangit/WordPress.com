@@ -14,7 +14,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":305} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/07/1j97rcatdctpuvb3n2j2itg.png" alt="" class="wp-image-305" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/07/1j97rcatdctpuvb3n2j2itg.png" alt="" class="wp-image-305" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -42,7 +42,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":304,"width":"828px","height":"auto","aspectRatio":"1.864864864864865"} -->
-<figure class="wp-block-image is-resized"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/07/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2f29b59c44-ab90-4a5f-8f25-5bacc6e7a8ae_828x444.jpg" alt="" class="wp-image-304" style="aspect-ratio:1.864864864864865;width:828px;height:auto" /></figure>
+<figure class="wp-block-image is-resized"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/07/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2f29b59c44-ab90-4a5f-8f25-5bacc6e7a8ae_828x444.jpg" alt="" class="wp-image-304" style="aspect-ratio:1.864864864864865;width:828px;height:auto" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -136,7 +136,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":304,"width":"828px","height":"auto","aspectRatio":"1.864864864864865"} -->
-<figure class="wp-block-image is-resized"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/07/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2f29b59c44-ab90-4a5f-8f25-5bacc6e7a8ae_828x444.jpg" alt="" class="wp-image-304" style="aspect-ratio:1.864864864864865;width:828px;height:auto" /></figure>
+<figure class="wp-block-image is-resized"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/07/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2f29b59c44-ab90-4a5f-8f25-5bacc6e7a8ae_828x444.jpg" alt="" class="wp-image-304" style="aspect-ratio:1.864864864864865;width:828px;height:auto" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

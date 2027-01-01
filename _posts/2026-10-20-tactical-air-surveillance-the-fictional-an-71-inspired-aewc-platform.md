@@ -10,7 +10,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":574,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/servant-of-the-skies-pengabdi-langit-6ad7d7ccdf99f.png" alt="" class="wp-image-574" title="image" /></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/servant-of-the-skies-pengabdi-langit-6ad7d7ccdf99f.png" alt="" class="wp-image-574" title="image" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -34,7 +34,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":577,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/1fye8nffn95kifhpn1-_1lg.png" alt="image of IP-Free, copyright-safe commercial asset aviation model. View full asset specs &amp; formats on CGTrader" class="wp-image-577" /><figcaption class="wp-element-caption">IP-Free, copyright-safe commercial asset aviation model. <a href="https://www.cgtrader.com/designers/okb1creativedesignbureau" rel="noopener" target="_blank">View full asset specs &amp; formats on&nbsp;CGTrader</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/1fye8nffn95kifhpn1-_1lg.png" alt="image of IP-Free, copyright-safe commercial asset aviation model. View full asset specs &amp; formats on CGTrader" class="wp-image-577" /><figcaption class="wp-element-caption">IP-Free, copyright-safe commercial asset aviation model. <a href="https://www.cgtrader.com/designers/okb1creativedesignbureau" rel="noopener" target="_blank">View full asset specs &amp; formats on&nbsp;CGTrader</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -102,7 +102,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":576,"linkDestination":"custom"} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/1ldjcvn8h5rpbnigc2xy9eg.png" alt="image of IP-Free, copyright-safe commercial asset aviation model. View full asset specs &amp; formats on CGTrader" class="wp-image-576" /><figcaption class="wp-element-caption">IP-Free, copyright-safe commercial asset aviation model. <a href="https://www.cgtrader.com/designers/okb1creativedesignbureau" rel="noopener" target="_blank">View full asset specs &amp; formats on&nbsp;CGTrader</a></figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/1ldjcvn8h5rpbnigc2xy9eg.png" alt="image of IP-Free, copyright-safe commercial asset aviation model. View full asset specs &amp; formats on CGTrader" class="wp-image-576" /><figcaption class="wp-element-caption">IP-Free, copyright-safe commercial asset aviation model. <a href="https://www.cgtrader.com/designers/okb1creativedesignbureau" rel="noopener" target="_blank">View full asset specs &amp; formats on&nbsp;CGTrader</a></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

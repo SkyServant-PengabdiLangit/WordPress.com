@@ -10,7 +10,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":448} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/09/1ymokcuwkbq87awzwwxk2lg.jpeg" alt="" class="wp-image-448" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/09/1ymokcuwkbq87awzwwxk2lg.jpeg" alt="" class="wp-image-448" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -26,7 +26,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":446} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/09/1e9ifkzxhuakurd6nupjw8w.jpeg" alt="" class="wp-image-446" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/09/1e9ifkzxhuakurd6nupjw8w.jpeg" alt="" class="wp-image-446" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -100,7 +100,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":445} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/09/1rswewgkmoi_0aborm_pkjg.jpeg" alt="" class="wp-image-445" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/09/1rswewgkmoi_0aborm_pkjg.jpeg" alt="" class="wp-image-445" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -126,7 +126,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":447} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/09/1p8hhahpkqtg_jxljeq4s2q.jpeg" alt="" class="wp-image-447" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/09/1p8hhahpkqtg_jxljeq4s2q.jpeg" alt="" class="wp-image-447" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -156,7 +156,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":449} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/09/1ynkznre0wdgpxgrfcpjyjg.jpeg" alt="" class="wp-image-449" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/09/1ynkznre0wdgpxgrfcpjyjg.jpeg" alt="" class="wp-image-449" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

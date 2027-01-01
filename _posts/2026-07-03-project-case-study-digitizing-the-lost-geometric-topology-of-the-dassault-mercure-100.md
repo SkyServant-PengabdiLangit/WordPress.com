@@ -18,7 +18,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":200} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/07/1cr-gmmf2_hx1ibuu8jab1q.png" alt="" class="wp-image-200" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/07/1cr-gmmf2_hx1ibuu8jab1q.png" alt="" class="wp-image-200" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"className":"has-text-align-justify","style":{"typography":{"textAlign":"justify"}}} -->

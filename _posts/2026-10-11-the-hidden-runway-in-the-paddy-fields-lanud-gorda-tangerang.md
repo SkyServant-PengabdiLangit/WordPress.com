@@ -10,7 +10,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":531,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/screenshot-13942.jpg?w=1024" alt="" class="wp-image-531" /></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/screenshot-13942.jpg?w=1024" alt="" class="wp-image-531" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -50,7 +50,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":532,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/screenshot-13943.jpg?w=1024" alt="" class="wp-image-532" /></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/screenshot-13943.jpg?w=1024" alt="" class="wp-image-532" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading -->
@@ -70,7 +70,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":533,"sizeSlug":"large","linkDestination":"none","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/screenshot-13940.jpg?w=1024" alt="" class="wp-image-533" /><figcaption class="wp-element-caption"><em>Manual polygon layout in WorldEditor (WED) recreating Banten wet-rice paddies (sawah).</em></figcaption></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/screenshot-13940.jpg?w=1024" alt="" class="wp-image-533" /><figcaption class="wp-element-caption"><em>Manual polygon layout in WorldEditor (WED) recreating Banten wet-rice paddies (sawah).</em></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -88,7 +88,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":534,"sizeSlug":"large","linkDestination":"none","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/screenshot-13945.jpg?w=1024" alt="" class="wp-image-534" /><figcaption class="wp-element-caption"><em>A Vickers Wellington resting along the handcrafted paddy fields at Lanud Gorda in X-Plane 12.</em></figcaption></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/screenshot-13945.jpg?w=1024" alt="" class="wp-image-534" /><figcaption class="wp-element-caption"><em>A Vickers Wellington resting along the handcrafted paddy fields at Lanud Gorda in X-Plane 12.</em></figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:separator -->

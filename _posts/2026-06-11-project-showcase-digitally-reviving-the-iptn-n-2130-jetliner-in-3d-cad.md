@@ -18,7 +18,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":115,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/h5ixys5d9ltpmby0kdkanz1dlhsr.png?w=838" alt="" class="wp-image-115" /></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/h5ixys5d9ltpmby0kdkanz1dlhsr.png?w=838" alt="" class="wp-image-115" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -62,7 +62,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":114,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/image-3.png?w=599" alt="" class="wp-image-114" /></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/image-3.png?w=599" alt="" class="wp-image-114" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -96,7 +96,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image -->
-<figure class="wp-block-image"><img src="http://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/9f438-1mf-54_wkmlrn5gvsvr216a.png" alt="" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/9f438-1mf-54_wkmlrn5gvsvr216a.png" alt="" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -104,7 +104,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image -->
-<figure class="wp-block-image"><img src="http://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/39f20-1ofujl8xnt-sawr49khrj4a.png" alt="" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/39f20-1ofujl8xnt-sawr49khrj4a.png" alt="" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

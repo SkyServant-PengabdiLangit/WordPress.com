@@ -10,7 +10,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":589} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/1n1caiy-1a5jtdledkke7ha.png" alt="In-game render of the plugin’s PSP.pol Martson Mat by OKB-1 Creative Design Bureau" class="wp-image-589" /><figcaption class="wp-element-caption">In-game render of the plugin’s PSP.pol Martson Mat by OKB-1 Creative Design&nbsp;Bureau</figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/1n1caiy-1a5jtdledkke7ha.png" alt="In-game render of the plugin’s PSP.pol Martson Mat by OKB-1 Creative Design Bureau" class="wp-image-589" /><figcaption class="wp-element-caption">In-game render of the plugin’s PSP.pol Martson Mat by OKB-1 Creative Design&nbsp;Bureau</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -48,7 +48,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":587} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/1dl1sf57fudjf-bq9g1lkwa.png" alt="WED screen capture during custom polygon texture placement in Tempelhof Airfield." class="wp-image-587" /><figcaption class="wp-element-caption">WED screen capture during custom polygon texture placement in Tempelhof Airfield.</figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/1dl1sf57fudjf-bq9g1lkwa.png" alt="WED screen capture during custom polygon texture placement in Tempelhof Airfield." class="wp-image-587" /><figcaption class="wp-element-caption">WED screen capture during custom polygon texture placement in Tempelhof Airfield.</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -66,7 +66,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":586} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/1zytempmqrjaycv-fb15b6a.png" alt="In game footage capture for the PBR Asphalt texture." class="wp-image-586" /><figcaption class="wp-element-caption">In game footage capture for the PBR Asphalt&nbsp;texture.</figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/1zytempmqrjaycv-fb15b6a.png" alt="In game footage capture for the PBR Asphalt texture." class="wp-image-586" /><figcaption class="wp-element-caption">In game footage capture for the PBR Asphalt&nbsp;texture.</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -88,7 +88,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":588} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/13xxmgiztm3mvmotfvjszyq.png" alt="In-game footage render for the weathered pavement surfaces" class="wp-image-588" /><figcaption class="wp-element-caption">In-game footage render for the weathered pavement&nbsp;surfaces</figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/13xxmgiztm3mvmotfvjszyq.png" alt="In-game footage render for the weathered pavement surfaces" class="wp-image-588" /><figcaption class="wp-element-caption">In-game footage render for the weathered pavement&nbsp;surfaces</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -176,7 +176,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image {"id":590} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/1h8cw8xjs7fuvy2rpbbh_da.png" alt="" class="wp-image-590" /><figcaption class="wp-element-caption">In-game reder for rusted corrugated surfaces PBR&nbsp;texture</figcaption></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/1h8cw8xjs7fuvy2rpbbh_da.png" alt="" class="wp-image-590" /><figcaption class="wp-element-caption">In-game reder for rusted corrugated surfaces PBR&nbsp;texture</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->

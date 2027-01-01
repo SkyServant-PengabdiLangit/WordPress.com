@@ -18,7 +18,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":493,"width":"520px","height":"auto","aspectRatio":"1.1403508771929824"} -->
-<figure class="wp-block-image is-resized"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/09/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2fc3d6286d-02bc-4dbd-b533-75e51e001b3b_520x456.jpg" alt="" class="wp-image-493" style="aspect-ratio:1.1403508771929824;width:520px;height:auto" /></figure>
+<figure class="wp-block-image is-resized"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/09/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2fc3d6286d-02bc-4dbd-b533-75e51e001b3b_520x456.jpg" alt="" class="wp-image-493" style="aspect-ratio:1.1403508771929824;width:520px;height:auto" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -55,7 +55,7 @@ wp_status: publish
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><strong>Current Status:</strong> Decommissioned (2015) / Redeveloped<img src="http://servantoftheskies.wordpress.com/wp-content/uploads/2026/09/32aa1-1xzwnrvwgpppfdf_l9bsuza.png"></li>
+<li><strong>Current Status:</strong> Decommissioned (2015) / Redeveloped<img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/09/32aa1-1xzwnrvwgpppfdf_l9bsuza.png"></li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 

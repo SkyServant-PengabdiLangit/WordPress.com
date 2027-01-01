@@ -18,7 +18,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":253} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/07/1dgbv9kyxe0xzbmxooanucw.png" alt="" class="wp-image-253" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/07/1dgbv9kyxe0xzbmxooanucw.png" alt="" class="wp-image-253" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -30,7 +30,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":255} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/07/1h5qa3_fjyjl92arvgwsoaw.png" alt="" class="wp-image-255" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/07/1h5qa3_fjyjl92arvgwsoaw.png" alt="" class="wp-image-255" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -50,7 +50,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":256} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/07/1ifzuasfa0g5-ujaamqvbfq.png" alt="" class="wp-image-256" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/07/1ifzuasfa0g5-ujaamqvbfq.png" alt="" class="wp-image-256" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -118,7 +118,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":254} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/07/1sw-tty1cb_kowainwff_og.png" alt="" class="wp-image-254" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/07/1sw-tty1cb_kowainwff_og.png" alt="" class="wp-image-254" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:separator -->

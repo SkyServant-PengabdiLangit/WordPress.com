@@ -26,7 +26,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":123,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/screenshot-2026-05-20-122448.jpg?w=565" alt="" class="wp-image-123" /><figcaption class="wp-element-caption">Experimental setup of the 2 kg aluminum load cell with BF-350 foil strain gauges on a rigid testing rig.</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/screenshot-2026-05-20-122448.jpg?w=565" alt="" class="wp-image-123" /><figcaption class="wp-element-caption">Experimental setup of the 2 kg aluminum load cell with BF-350 foil strain gauges on a rigid testing rig.</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"align":"justify","className":"has-text-align-justify","style":{"typography":{"textAlign":"justify"}}} -->
@@ -78,7 +78,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":125,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/load-cell-arduino-calibration-2.jpg?w=713" alt="" class="wp-image-125" /><figcaption class="wp-element-caption">The resulting calibrated data measured in the Arduino</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/load-cell-arduino-calibration-2.jpg?w=713" alt="" class="wp-image-125" /><figcaption class="wp-element-caption">The resulting calibrated data measured in the Arduino</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"align":"justify","className":"has-text-align-justify","style":{"typography":{"textAlign":"justify"}}} -->
@@ -102,7 +102,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":127,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/screenshot-2026-05-20-122518.jpg?w=511" alt="" class="wp-image-127" /><figcaption class="wp-element-caption">Comparative study of the data by Arduino to other mass weighing kitchen scale</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/screenshot-2026-05-20-122518.jpg?w=511" alt="" class="wp-image-127" /><figcaption class="wp-element-caption">Comparative study of the data by Arduino to other mass weighing kitchen scale</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

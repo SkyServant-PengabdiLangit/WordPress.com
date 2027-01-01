@@ -136,7 +136,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image -->
-<figure class="wp-block-image"><img src="http://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/477e1-1b-1yo62xoibnmnb8xv33vw.png" alt="" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/477e1-1b-1yo62xoibnmnb8xv33vw.png" alt="" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

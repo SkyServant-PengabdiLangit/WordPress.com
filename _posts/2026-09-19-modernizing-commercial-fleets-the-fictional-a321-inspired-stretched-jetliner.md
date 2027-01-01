@@ -10,7 +10,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":453,"width":"521px","height":"auto","aspectRatio":"1.2960199004975124"} -->
-<figure class="wp-block-image is-resized"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/09/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2f0a7bb2cd-67f8-454f-8e15-d65aabc56d90_521x402.jpg" alt="" class="wp-image-453" style="aspect-ratio:1.2960199004975124;width:521px;height:auto" /></figure>
+<figure class="wp-block-image is-resized"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/09/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2f0a7bb2cd-67f8-454f-8e15-d65aabc56d90_521x402.jpg" alt="" class="wp-image-453" style="aspect-ratio:1.2960199004975124;width:521px;height:auto" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -26,7 +26,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":455,"width":"688px","height":"auto","aspectRatio":"1.7551020408163265"} -->
-<figure class="wp-block-image is-resized"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/09/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2f5ab2ca61-32b2-4aaa-8758-269cb4ed9966_688x392.jpg" alt="" class="wp-image-455" style="aspect-ratio:1.7551020408163265;width:688px;height:auto" /></figure>
+<figure class="wp-block-image is-resized"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/09/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2f5ab2ca61-32b2-4aaa-8758-269cb4ed9966_688x392.jpg" alt="" class="wp-image-455" style="aspect-ratio:1.7551020408163265;width:688px;height:auto" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -94,7 +94,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":453,"width":"521px","height":"auto","aspectRatio":"1.2960199004975124"} -->
-<figure class="wp-block-image is-resized"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/09/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2f0a7bb2cd-67f8-454f-8e15-d65aabc56d90_521x402.jpg" alt="" class="wp-image-453" style="aspect-ratio:1.2960199004975124;width:521px;height:auto" /></figure>
+<figure class="wp-block-image is-resized"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/09/https3a2f2fsubstack-post-media.s3.amazonaws.com2fpublic2fimages2f0a7bb2cd-67f8-454f-8e15-d65aabc56d90_521x402.jpg" alt="" class="wp-image-453" style="aspect-ratio:1.2960199004975124;width:521px;height:auto" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

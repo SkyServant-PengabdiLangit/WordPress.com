@@ -14,7 +14,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/7298d-0-38p78bwvp6krivp.jpg" alt="" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/7298d-0-38p78bwvp6krivp.jpg" alt="" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"align":"justify","className":"has-text-align-justify","style":{"typography":{"textAlign":"justify"}}} -->
@@ -26,7 +26,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/0fa99-0hd8p0nsxpqbwotmy.jpg" alt="" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/0fa99-0hd8p0nsxpqbwotmy.jpg" alt="" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"align":"justify","className":"has-text-align-justify","style":{"typography":{"textAlign":"justify"}}} -->
@@ -92,7 +92,7 @@ wp_status: publish
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><strong>Hardware-to-Software Alignment:</strong> Side-by-side comparison tables between manual DMM readouts and PyVISA-acquired lines confirm how accurately custom software execution loops capture rapid voltage transitions without dropping critical data packets.<img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/c37d7-00-qkpgurebbhmqw9.jpg"></li>
+<li><strong>Hardware-to-Software Alignment:</strong> Side-by-side comparison tables between manual DMM readouts and PyVISA-acquired lines confirm how accurately custom software execution loops capture rapid voltage transitions without dropping critical data packets.<img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/c37d7-00-qkpgurebbhmqw9.jpg"></li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
@@ -143,7 +143,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/92f2b-0lfjtz0ocrcqxi4ly.jpg" alt="" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/92f2b-0lfjtz0ocrcqxi4ly.jpg" alt="" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:separator -->
@@ -159,7 +159,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/06/66460-0bshjr2rtxhhbldgx.jpg" alt="" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/06/66460-0bshjr2rtxhhbldgx.jpg" alt="" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"align":"justify","className":"has-text-align-justify","style":{"typography":{"textAlign":"justify"}}} -->

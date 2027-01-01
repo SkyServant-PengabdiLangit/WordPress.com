@@ -22,7 +22,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image -->
-<figure class="wp-block-image"><img src="http://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/adb72-1eisogrybaj60i1p9rupm-q.png" alt="" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/adb72-1eisogrybaj60i1p9rupm-q.png" alt="" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -52,7 +52,7 @@ wp_status: publish
 <!-- /wp:list -->
 
 <!-- wp:image -->
-<figure class="wp-block-image"><img src="http://servantoftheskies.wordpress.com/wp-content/uploads/2026/10/507cc-19a3a4unpy3kahlxw_tigog.png" alt="" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/10/507cc-19a3a4unpy3kahlxw_tigog.png" alt="" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->

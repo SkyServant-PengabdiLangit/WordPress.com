@@ -14,7 +14,7 @@ wp_status: publish
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"style":{"color":{"duotone":"var:preset|duotone|duotone-2"}}} -->
-<figure class="wp-block-image"><img src="https://servantoftheskies.wordpress.com/wp-content/uploads/2026/07/9c565-1g05zvuij1fcgrde8s6gphq.png" alt="" /></figure>
+<figure class="wp-block-image"><img src="https://skyservant-pengabdilangit.github.io/WordPress.com/wp-content/uploads/2026/07/9c565-1g05zvuij1fcgrde8s6gphq.png" alt="" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
