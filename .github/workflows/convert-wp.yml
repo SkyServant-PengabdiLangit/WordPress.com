@@ -31,10 +31,6 @@ jobs:
               "content": "http://purl.org/rss/1.0/modules/content/",
           }
 
-          img_pattern = re.compile(
-              r'https://servantoftheskies\.wordpress\.com/wp-content/uploads/(\d{4}/\d{2}/[^"\s\)?]+)(?:\?[^"\s\)]*)?'
-          )
-
           tree = ET.parse(xml_file)
           root = tree.getroot()
           channel = root.find("channel")
@@ -49,13 +45,6 @@ jobs:
               title = (item.findtext("title") or "Untitled").strip()
               safe_title = title.replace('"', '\\"')
               content = item.findtext("content:encoded", "", ns) or ""
-
-              # Rewrite WordPress image URLs to local repo folder
-              content = img_pattern.sub(
-                  r"{{ '/media-export-254995081-from-0-to-935/\1' | relative_url }}",
-                  content,
-              )
-
               date_str = item.findtext("wp:post_date", "", ns) or "2020-01-01 00:00:00"
               date_part = date_str.split(" ")[0]
               if not re.match(r"^\d{4}-\d{2}-\d{2}$", date_part):
@@ -88,3 +77,10 @@ jobs:
           git add _posts
           git commit -m "Import published, scheduled, and draft posts from WordPress XML" || echo "No changes to commit"
           git push
+          
+title: Servant of the Skies
+theme: minima
+baseurl: "/WordPress.com"
+url: "https://skyservant-pengabdilangit.github.io"
+description: ""
+future: true
